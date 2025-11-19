@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../RestaurantSystem.MAUI/RestaurantSystem.MAUI.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="RestaurantSystem.API.csproj" />
+</Solution>

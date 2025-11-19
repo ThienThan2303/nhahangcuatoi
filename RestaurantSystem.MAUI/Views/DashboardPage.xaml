@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantSystem.MAUI.Views.DashboardPage"
+             Title="Dashboard"
+             BackgroundColor="#F5F7FA">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <Grid ColumnDefinitions="*, Auto">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Tổng quan" 
+                           FontSize="28" FontAttributes="Bold" TextColor="#2C3E50"/>
+                    <Label Text="Xin chào, Quản lý 👋" 
+                           FontSize="16" TextColor="#7F8C8D"/>
+                </VerticalStackLayout>
+
+                <Border Grid.Column="1" StrokeShape="RoundRectangle 25" 
+                        HeightRequest="50" WidthRequest="50" StrokeThickness="0">
+                    <Image Source="dotnet_bot.png" Aspect="AspectFill"/>
+                </Border>
+            </Grid>
+
+            <Grid ColumnDefinitions="*, *" ColumnSpacing="15">
+                <Border Grid.Column="0" StrokeShape="RoundRectangle 15" BackgroundColor="#9E6F40" StrokeThickness="0" Padding="15">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Offset="0,5" Radius="10" Opacity="0.1"/>
+                    </Border.Shadow>
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Doanh thu hôm nay" TextColor="White" Opacity="0.9" FontSize="12"/>
+                        <Label Text="2.500.000đ" TextColor="White" FontAttributes="Bold" FontSize="22"/>
+                        <Label Text="+15% so với hôm qua" TextColor="#EFEFEF" FontSize="10"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border Grid.Column="1" StrokeShape="RoundRectangle 15" BackgroundColor="White" StrokeThickness="0" Padding="15">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Offset="0,5" Radius="10" Opacity="0.05"/>
+                    </Border.Shadow>
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Đơn đang chờ" TextColor="#7F8C8D" FontSize="12"/>
+                        <Label Text="12" TextColor="#2C3E50" FontAttributes="Bold" FontSize="22"/>
+                        <Label Text="Cần xử lý gấp" TextColor="#E74C3C" FontSize="10"/>
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+
+            <Label Text="Chức năng quản lý" FontSize="18" FontAttributes="Bold" TextColor="#2C3E50" Margin="0,10,0,0"/>
+
+            <Grid ColumnDefinitions="*, *" RowDefinitions="120, 120" ColumnSpacing="15" RowSpacing="15">
+
+                <Border Grid.Row="0" Grid.Column="0" StrokeShape="RoundRectangle 15" BackgroundColor="White" StrokeThickness="0">
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                        <Image Source="dotnet_bot.png" HeightRequest="40" WidthRequest="40"/>
+                        <Label Text="Thực Đơn" FontAttributes="Bold" TextColor="#2C3E50"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border Grid.Row="0" Grid.Column="1" StrokeShape="RoundRectangle 15" BackgroundColor="White" StrokeThickness="0">
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                        <Image Source="dotnet_bot.png" HeightRequest="40" WidthRequest="40"/>
+                        <Label Text="Sơ Đồ Bàn" FontAttributes="Bold" TextColor="#2C3E50"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="0" StrokeShape="RoundRectangle 15" BackgroundColor="White" StrokeThickness="0">
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                        <Image Source="dotnet_bot.png" HeightRequest="40" WidthRequest="40"/>
+                        <Label Text="Nhân Sự" FontAttributes="Bold" TextColor="#2C3E50"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="1" StrokeShape="RoundRectangle 15" BackgroundColor="White" StrokeThickness="0">
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                        <Image Source="dotnet_bot.png" HeightRequest="40" WidthRequest="40"/>
+                        <Label Text="Báo Cáo" FontAttributes="Bold" TextColor="#2C3E50"/>
+                    </VerticalStackLayout>
+                </Border>
+
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
