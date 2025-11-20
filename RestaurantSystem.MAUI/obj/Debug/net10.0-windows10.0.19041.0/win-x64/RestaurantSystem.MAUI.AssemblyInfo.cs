@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestaurantSystem.MAUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+37098d13b7e24ad16d5f0d04124929b0a5193b8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestaurantSystem.MAUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestaurantSystem.MAUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

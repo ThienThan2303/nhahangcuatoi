@@ -215,3 +215,4 @@ D:\Tu_Lam\RestaurantSystem.API\obj\Debug\net10.0\ref\RestaurantSystem.API.dll
 D:\Tu_Lam\RestaurantSystem.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\Tu_Lam\RestaurantSystem.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\Tu_Lam\RestaurantSystem.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Tu_Lam\RestaurantSystem.API\obj\Debug\net10.0\RestaurantSystem.API.sourcelink.json

@@ -12,6 +12,8 @@ public partial class Taikhoan
     public int MaNv { get; set; }
 
     public string? Quyen { get; set; }
+    public string? OtpCode { get; set; }
+    public DateTime? OtpExpiry { get; set; }
 
     public virtual Nhanvien MaNvNavigation { get; set; } = null!;
 }

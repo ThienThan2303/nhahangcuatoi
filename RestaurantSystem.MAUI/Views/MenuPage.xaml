@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantSystem.MAUI.Views.MenuPage"
+             xmlns:vm="clr-namespace:RestaurantSystem.MAUI.ViewModels"
+             xmlns:model="clr-namespace:RestaurantSystem.MAUI.Models"
+             x:DataType="vm:MenuPageViewModel"
+             Title="Thực Đơn"
+             BackgroundColor="#F5F7FA">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <CollectionView Grid.Row="0" 
+                        ItemsSource="{Binding Categories}"
+                        SelectedItem="{Binding SelectedCategory}"
+                        SelectionMode="Single"
+                        HeightRequest="60"
+                        Margin="10,10,0,10">
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Horizontal" ItemSpacing="10"/>
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="model:Danhmuc">
+                    <Border StrokeShape="RoundRectangle 20" 
+                            StrokeThickness="0"
+                            BackgroundColor="White"
+                            Padding="20,10">
+                        <VisualStateManager.VisualStateGroups>
+                            <VisualStateGroupList>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualState x:Name="Normal" />
+                                    <VisualState x:Name="Selected">
+                                        <VisualState.Setters>
+                                            <Setter Property="BackgroundColor" Value="#9E6F40" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                            </VisualStateGroupList>
+                        </VisualStateManager.VisualStateGroups>
+
+                        <Label Text="{Binding TenDm}" 
+                               TextColor="#333" 
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <RefreshView Grid.Row="1" Command="{Binding LoadDataCommand}" IsRefreshing="{Binding IsLoading}">
+            <CollectionView ItemsSource="{Binding Foods}" Margin="10">
+                <CollectionView.ItemsLayout>
+                    <GridItemsLayout Orientation="Vertical" Span="2" VerticalItemSpacing="10" HorizontalItemSpacing="10"/>
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="model:Monan">
+                        <Border StrokeShape="RoundRectangle 15" BackgroundColor="White" StrokeThickness="0" Padding="0">
+                            <VerticalStackLayout>
+                                <Image Source="dotnet_bot.png" 
+                                       Aspect="AspectFill" 
+                                       HeightRequest="120" 
+                                       WidthRequest="180"/>
+
+                                <VerticalStackLayout Padding="10" Spacing="5">
+                                    <Label Text="{Binding TenMa}" FontAttributes="Bold" FontSize="16" LineBreakMode="TailTruncation"/>
+                                    <Label Text="{Binding DonGia, StringFormat='{0:N0} đ'}" TextColor="#E74C3C" FontAttributes="Bold"/>
+                                </VerticalStackLayout>
+                            </VerticalStackLayout>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </RefreshView>
+
+        <ActivityIndicator Grid.RowSpan="2" IsRunning="{Binding IsLoading}" 
+                           HorizontalOptions="Center" VerticalOptions="Center" Color="#9E6F40"/>
+    </Grid>
+</ContentPage>

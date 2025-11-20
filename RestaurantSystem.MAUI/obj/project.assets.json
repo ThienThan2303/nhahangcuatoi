@@ -16249,7 +16249,7 @@
         }
       }
     },
-    "net10.0-ios26.0": {
+    "net10.0-ios26.1": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -16928,7 +16928,7 @@
         }
       }
     },
-    "net10.0-ios26.0/android-arm64": {
+    "net10.0-ios26.1/android-arm64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -17607,7 +17607,7 @@
         }
       }
     },
-    "net10.0-ios26.0/android-x64": {
+    "net10.0-ios26.1/android-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -18286,7 +18286,7 @@
         }
       }
     },
-    "net10.0-ios26.0/iossimulator-x64": {
+    "net10.0-ios26.1/iossimulator-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -18965,7 +18965,7 @@
         }
       }
     },
-    "net10.0-ios26.0/maccatalyst-x64": {
+    "net10.0-ios26.1/maccatalyst-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -19644,7 +19644,7 @@
         }
       }
     },
-    "net10.0-ios26.0/win-x64": {
+    "net10.0-ios26.1/win-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -20323,7 +20323,7 @@
         }
       }
     },
-    "net10.0-maccatalyst26.0": {
+    "net10.0-maccatalyst26.1": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -21092,7 +21092,7 @@
         }
       }
     },
-    "net10.0-maccatalyst26.0/android-arm64": {
+    "net10.0-maccatalyst26.1/android-arm64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -21778,7 +21778,7 @@
         }
       }
     },
-    "net10.0-maccatalyst26.0/android-x64": {
+    "net10.0-maccatalyst26.1/android-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -22464,7 +22464,7 @@
         }
       }
     },
-    "net10.0-maccatalyst26.0/iossimulator-x64": {
+    "net10.0-maccatalyst26.1/iossimulator-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -23147,7 +23147,7 @@
         }
       }
     },
-    "net10.0-maccatalyst26.0/maccatalyst-x64": {
+    "net10.0-maccatalyst26.1/maccatalyst-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -23833,7 +23833,7 @@
         }
       }
     },
-    "net10.0-maccatalyst26.0/win-x64": {
+    "net10.0-maccatalyst26.1/win-x64": {
       "CommunityToolkit.Maui/11.1.1": {
         "type": "package",
         "dependencies": {
@@ -35016,7 +35016,7 @@
       "SQLitePCLRaw.bundle_green >= 2.1.10",
       "Syncfusion.Maui.Toolkit >= 1.0.7"
     ],
-    "net10.0-ios26.0": [
+    "net10.0-ios26.1": [
       "CommunityToolkit.Maui >= 11.1.1",
       "CommunityToolkit.Mvvm >= 8.3.2",
       "Microsoft.Data.Sqlite.Core >= 8.0.8",
@@ -35028,7 +35028,7 @@
       "SQLitePCLRaw.bundle_green >= 2.1.10",
       "Syncfusion.Maui.Toolkit >= 1.0.7"
     ],
-    "net10.0-maccatalyst26.0": [
+    "net10.0-maccatalyst26.1": [
       "CommunityToolkit.Maui >= 11.1.1",
       "CommunityToolkit.Mvvm >= 8.3.2",
       "Microsoft.Data.Sqlite.Core >= 8.0.8",
@@ -35090,11 +35090,11 @@
           "targetAlias": "net10.0-android",
           "projectReferences": {}
         },
-        "net10.0-ios26.0": {
+        "net10.0-ios26.1": {
           "targetAlias": "net10.0-ios",
           "projectReferences": {}
         },
-        "net10.0-maccatalyst26.0": {
+        "net10.0-maccatalyst26.1": {
           "targetAlias": "net10.0-maccatalyst",
           "projectReferences": {}
         },
@@ -35463,7 +35463,7 @@
           "System.Xml.XPath.XDocument": "(,5.0.32767]"
         }
       },
-      "net10.0-ios26.0": {
+      "net10.0-ios26.1": {
         "targetAlias": "net10.0-ios",
         "dependencies": {
           "CommunityToolkit.Maui": {
@@ -35807,7 +35807,7 @@
           "System.Xml.XPath.XDocument": "(,5.0.32767]"
         }
       },
-      "net10.0-maccatalyst26.0": {
+      "net10.0-maccatalyst26.1": {
         "targetAlias": "net10.0-maccatalyst",
         "dependencies": {
           "CommunityToolkit.Maui": {

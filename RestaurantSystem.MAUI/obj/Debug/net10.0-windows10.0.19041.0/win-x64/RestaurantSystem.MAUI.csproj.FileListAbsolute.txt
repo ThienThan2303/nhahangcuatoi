@@ -536,3 +536,16 @@ D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\Mi
 D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\Microsoft.Extensions.Diagnostics.dll
 D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\Microsoft.Extensions.Http.dll
 D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\RestaurantSystem.MAUI.sourcelink.json
+D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\icon_staff.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\icon_staff.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\icon_add_food.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\icon_menu.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\icon_promo.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\icon_table.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\icon_add_food.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\icon_menu.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\icon_promo.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\icon_table.scale-100.png
+D:\Tu_Lam\RestaurantSystem.MAUI\bin\Debug\net10.0-windows10.0.19041.0\win-x64\icon_report.scale-100.jpg
+D:\Tu_Lam\RestaurantSystem.MAUI\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\icon_report.scale-100.jpg

@@ -5,13 +5,12 @@ using Microsoft.Extensions.DependencyInjection;
 using RestaurantSystem.MAUI.Services;
 using RestaurantSystem.MAUI.ViewModels;
 using System.Net.Http;
-using RestaurantSystem.MAUI.Views; // 🎯 QUAN TRỌNG: Cần để nhận diện LoginPage và các trang khác
+using RestaurantSystem.MAUI.Views;
 
 namespace RestaurantSystem.MAUI
 {
     public static class MauiProgram
     {
-        // Biến tĩnh để App.xaml.cs truy cập Service Provider
         public static MauiApp Current { get; private set; }
 
         public static MauiApp CreateMauiApp()
@@ -28,7 +27,6 @@ namespace RestaurantSystem.MAUI
                     {
                         handler.PlatformView.SingleSelectionFollowsFocus = false;
                     });
-
                     Microsoft.Maui.Handlers.ContentViewHandler.Mapper.AppendToMapping(nameof(Pages.Controls.CategoryChart), (handler, view) =>
                     {
                         if (view is Pages.Controls.CategoryChart && handler.PlatformView is Microsoft.Maui.Platform.ContentPanel contentPanel)
@@ -55,18 +53,17 @@ namespace RestaurantSystem.MAUI
             // KHỐI ĐĂNG KÝ DỊCH VỤ (SERVICES BLOCK)
             // =======================================================
 
-            // 1. Đăng ký HTTP và Auth Service
             builder.Services.AddHttpClient();
             builder.Services.AddSingleton<AuthService>();
 
-            // 2. Đăng ký View & ViewModels
-            // 🎯 QUAN TRỌNG: Phải đăng ký LoginPage thì App.xaml.cs mới gọi được
+            // View & ViewModel Login
             builder.Services.AddTransient<LoginPage>();
-
             builder.Services.AddSingleton<LoginPageViewModel>();
 
-            // 3. Các Services/Repositories khác (Code cũ của bạn)
-            // Lưu ý: Nếu mấy dòng dưới báo đỏ, bạn nhớ thêm using namespace chứa tụi nó (thường là .Repositories)
+            // 👇 MỚI: Đăng ký DashboardViewModel
+            builder.Services.AddTransient<DashboardViewModel>();
+
+            // Các Services/Repositories khác
             builder.Services.AddSingleton<ProjectRepository>();
             builder.Services.AddSingleton<TaskRepository>();
             builder.Services.AddSingleton<CategoryRepository>();
@@ -77,12 +74,10 @@ namespace RestaurantSystem.MAUI
             builder.Services.AddSingleton<ProjectListPageModel>();
             builder.Services.AddSingleton<ManageMetaPageModel>();
 
-            // 4. Đăng ký Shell Routes
+            // Shell Routes
             builder.Services.AddTransientWithShellRoute<ProjectDetailPage, ProjectDetailPageModel>("project");
             builder.Services.AddTransientWithShellRoute<TaskDetailPage, TaskDetailPageModel>("task");
 
-            // =======================================================
-            // BUILD & GÁN CURRENT (Lệnh cuối cùng)
             // =======================================================
             var app = builder.Build();
             Current = app;

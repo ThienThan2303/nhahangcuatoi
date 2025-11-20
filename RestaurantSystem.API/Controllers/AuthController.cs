@@ -42,7 +42,8 @@ namespace RestaurantSystem.API.Controllers
                 Message = "Đăng nhập thành công!",
                 HoTen = user.MaNvNavigation.HoTen,
                 ChucVu = user.Quyen, // Admin/Staff
-                MaNV = user.MaNv
+                MaNV = user.MaNv,
+                Avatar = user.MaNvNavigation.Avatar
             });
         }
     }

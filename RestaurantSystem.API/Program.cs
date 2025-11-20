@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using RestaurantSystem.API.Models; // Đổi cái này nếu tên namespace bạn khác
+using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 

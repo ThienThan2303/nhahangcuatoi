@@ -44,13 +44,12 @@ namespace RestaurantSystem.MAUI.ViewModels
 
                 if (result.MaNV > 0)
                 {
-                    // 1. Thông báo thành công (Có thể bỏ nếu thấy phiền, hoặc giữ lại)
-                    // await Application.Current.MainPage.DisplayAlert("Thành công!", $"Xin chào {result.HoTen}.", "OK");
+                    // Lưu thông tin người dùng vào bộ nhớ máy để dùng ở các trang khác
+                    Preferences.Set("UserName", result.HoTen);
+                    Preferences.Set("UserAvatar", result.Avatar); // 👈 LƯU AVATAR
 
-                    // 2. CHUYỂN HƯỚNG SANG DASHBOARD
-                    // Cách này thay thế hoàn toàn trang Login bằng trang Dashboard
-                    // Người dùng bấm Back sẽ thoát app chứ không quay lại Login (đúng logic)
-                    Application.Current.MainPage = new Views.DashboardPage();
+                    await Application.Current.MainPage.DisplayAlert("Thành công!", $"Xin chào {result.HoTen}.", "OK");
+                    Application.Current.MainPage = new NavigationPage(new Views.DashboardPage());
                 }
                 else
                 {

@@ -10,6 +10,9 @@ public partial class Nhanvien
     public string HoTen { get; set; } = null!;
 
     public string? Sdt { get; set; }
+    public string Email { get; set; } // Đã thêm từ trước
+
+    public string Avatar { get; set; } // 👈 THÊM DÒNG NÀY
 
     public string? ChucVu { get; set; }
 
