@@ -4235,11 +4235,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Tu_Lam\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
+      "projectUniqueName": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
       "projectName": "RestaurantSystem.API",
-      "projectPath": "D:\\Tu_Lam\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
+      "projectPath": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
       "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-      "outputPath": "D:\\Tu_Lam\\RestaurantSystem.API\\obj\\",
+      "outputPath": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

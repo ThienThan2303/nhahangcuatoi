@@ -24,8 +24,17 @@ namespace RestaurantSystem.MAUI.ViewModels
             _authService = authService;
         }
 
-        public bool CanLogin => !string.IsNullOrEmpty(Username) && !string.IsNullOrEmpty(Password) && !IsBusy;
+        /// <summary>
+        /// Kiểm tra xem có thể đăng nhập không
+        /// </summary>
+        public bool CanLogin =>
+            !string.IsNullOrWhiteSpace(Username) &&
+            !string.IsNullOrWhiteSpace(Password) &&
+            !IsBusy;
 
+        /// <summary>
+        /// Xử lý đăng nhập
+        /// </summary>
         [RelayCommand(CanExecute = nameof(CanLogin))]
         private async Task Login()
         {
@@ -44,23 +53,41 @@ namespace RestaurantSystem.MAUI.ViewModels
 
                 if (result.MaNV > 0)
                 {
-                    // Lưu thông tin người dùng vào bộ nhớ máy để dùng ở các trang khác
+                    // Lưu thông tin người dùng vào bộ nhớ máy
                     Preferences.Set("UserName", result.HoTen);
-                    Preferences.Set("UserAvatar", result.Avatar); // 👈 LƯU AVATAR
+                    Preferences.Set("UserAvatar", result.Avatar);
+                    Preferences.Set("UserId", result.MaNV.ToString());
 
-                    await Application.Current.MainPage.DisplayAlert("Thành công!", $"Xin chào {result.HoTen}.", "OK");
-                    Application.Current.MainPage = new NavigationPage(new Views.DashboardPage());
+                    // Hiển thị thông báo thành công
+                    await Application.Current.MainPage.DisplayAlert(
+                        "Thành công!",
+                        $"Xin chào {result.HoTen}.",
+                        "OK");
+
+                    // Chuyển đến Dashboard
+                    Application.Current.MainPage = new NavigationPage(new DashboardPage());
                 }
                 else
                 {
-                    // ✅ SỬA TẠI ĐÂY
-                    await Application.Current.MainPage.DisplayAlert("Lỗi đăng nhập", result.Message, "Thử lại");
+                    await Application.Current.MainPage.DisplayAlert(
+                        "Lỗi đăng nhập",
+                        result.Message ?? "Tên đăng nhập hoặc mật khẩu không đúng!",
+                        "Thử lại");
                 }
+            }
+            catch (HttpRequestException httpEx)
+            {
+                await Application.Current.MainPage.DisplayAlert(
+                    "Lỗi kết nối",
+                    "Không thể kết nối đến máy chủ. Vui lòng kiểm tra kết nối internet.",
+                    "OK");
             }
             catch (Exception ex)
             {
-                // ✅ SỬA TẠI ĐÂY
-                await Application.Current.MainPage.DisplayAlert("Lỗi nghiêm trọng", ex.Message, "OK");
+                await Application.Current.MainPage.DisplayAlert(
+                    "Lỗi nghiêm trọng",
+                    ex.Message,
+                    "OK");
             }
             finally
             {
@@ -69,7 +96,28 @@ namespace RestaurantSystem.MAUI.ViewModels
             }
         }
 
-        partial void OnUsernameChanged(string value) => LoginCommand.NotifyCanExecuteChanged();
-        partial void OnPasswordChanged(string value) => LoginCommand.NotifyCanExecuteChanged();
+        /// <summary>
+        /// Thông báo khi Username thay đổi
+        /// </summary>
+        partial void OnUsernameChanged(string value)
+        {
+            LoginCommand.NotifyCanExecuteChanged();
+        }
+
+        /// <summary>
+        /// Thông báo khi Password thay đổi
+        /// </summary>
+        partial void OnPasswordChanged(string value)
+        {
+            LoginCommand.NotifyCanExecuteChanged();
+        }
+
+        /// <summary>
+        /// Thông báo khi trạng thái IsBusy thay đổi
+        /// </summary>
+        partial void OnIsBusyChanged(bool value)
+        {
+            LoginCommand.NotifyCanExecuteChanged();
+        }
     }
 }

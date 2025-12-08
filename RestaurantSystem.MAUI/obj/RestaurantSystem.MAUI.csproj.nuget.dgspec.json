@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Tu_Lam\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj": {}
+    "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj": {}
   },
   "projects": {
-    "D:\\Tu_Lam\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj": {
+    "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
+        "projectUniqueName": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
         "projectName": "RestaurantSystem.MAUI",
-        "projectPath": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
+        "projectPath": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\obj\\",
+        "outputPath": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "fallbackFolders": [

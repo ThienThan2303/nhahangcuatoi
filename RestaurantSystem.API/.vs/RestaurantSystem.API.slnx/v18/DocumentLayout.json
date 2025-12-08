@@ -1,106 +1,67 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Tu_Lam\\RestaurantSystem.API\\",
+  "WorkspaceRootPath": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\views\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\views\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\views\\profilepopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\views\\profilepopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\viewmodels\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\views\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\views\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\viewmodels\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\viewmodels\\menupageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\models\\monan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.maui\\viewmodels\\menupageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\restaurantsystem.maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\models\\loginresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\views\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\views\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\services\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\models\\danhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\restaurantsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\restaurantsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:restaurantsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\AppData\\Local\\Temp\\.vsdbgsrc\\d4dd56c31b3681ab0cdc5d286216ce8fdd73ab35\\ViewsLoginPage.xaml.sg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43B5FBC0-E193-0954-9E2E-C3CB49F80E02}|..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj|d:\\tu_lam\\restaurantsystem.maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\restaurantsystem.api\\models\\nhahangcuatoicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|d:\\tu_lam\\nhahangcuatoi\\restaurantsystem.api\\models\\nhahangcuatoicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C825D2E-1674-E0E3-BD72-BDFDB633147B}|RestaurantSystem.API.csproj|solutionrelative:models\\nhahangcuatoicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -111,8 +72,112 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 21,
+          "SelectedChildIndex": 23,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAO8UAAAAAAAAAAAAwAQVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-20T13:49:39.029Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProfilePopup.xaml",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAArwBYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T17:04:20.846Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfilePopup.xaml.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml.cs",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\ProfilePopup.xaml.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAuwOMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:04:46.746Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAhwDkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:48:05.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAYwKsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:48:02.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
+              "ViewState": "AgIAAFIBAAAAAAAAAAAQwGwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T16:46:38.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAQwLUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:41:54.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAJMBAAAAAAAAAAAQwKYBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T16:38:49.821Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
@@ -143,35 +208,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Microsoft.Common.CurrentVersion.targets",
-              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ViewState": "AgIAAO8UAAAAAAAAAAAAwAQVAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-11-20T13:49:39.029Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DashboardViewModel.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\ViewModels\\DashboardViewModel.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAkwBYAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "LoginPageViewModel.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAgwG0AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T13:49:00.646Z",
+              "WhenOpened": "2025-12-08T16:38:29.089Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 9,
+              "Title": "MenuPageViewModel.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
+              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:38:27.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Nhanvien.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Models\\Nhanvien.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Models\\Nhanvien.cs",
               "RelativeDocumentMoniker": "Models\\Nhanvien.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Models\\Nhanvien.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Models\\Nhanvien.cs",
               "RelativeToolTip": "Models\\Nhanvien.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -179,11 +246,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 14,
               "Title": "Taikhoan.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Models\\Taikhoan.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Models\\Taikhoan.cs",
               "RelativeDocumentMoniker": "Models\\Taikhoan.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Models\\Taikhoan.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Models\\Taikhoan.cs",
               "RelativeToolTip": "Models\\Taikhoan.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -191,314 +258,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "MenuPage.xaml.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "FoodController.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Controllers\\FoodController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FoodController.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Controllers\\FoodController.cs",
+              "RelativeToolTip": "Controllers\\FoodController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwEMAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:23:10.987Z",
+              "WhenOpened": "2025-11-20T06:15:52.376Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T06:14:06.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RestaurantSystem.API.csproj",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
+              "RelativeDocumentMoniker": "RestaurantSystem.API.csproj",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
+              "RelativeToolTip": "RestaurantSystem.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T17:01:23.861Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "MenuPage.xaml",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\MenuPage.xaml",
-              "ViewState": "AgIAACYAAAAAAAAAAAAswDQAAABcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-20T06:22:59.927Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MenuPageViewModel.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\ViewModels\\MenuPageViewModel.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwDoAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:22:10.314Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "FoodService.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Services\\FoodService.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Services\\FoodService.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Services\\FoodService.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Services\\FoodService.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwBAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:21:15.432Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Monan.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\Monan.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Models\\Monan.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\Monan.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Models\\Monan.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:20:45.257Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Danhmuc.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\Danhmuc.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Models\\Danhmuc.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\Danhmuc.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Models\\Danhmuc.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:20:22.415Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Category.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Models\\Category.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\Category.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:20:07.427Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "FoodController.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Controllers\\FoodController.cs",
-              "RelativeDocumentMoniker": "Controllers\\FoodController.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Controllers\\FoodController.cs",
-              "RelativeToolTip": "Controllers\\FoodController.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAwwEMAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:15:52.376Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T06:14:06.472Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DashboardPage.xaml.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-19T17:45:45.975Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DashboardPage.xaml",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\DashboardPage.xaml",
-              "ViewState": "AgIAADoAAAAAAAAAAAAvwF0AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-19T17:43:30.561Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "LoginPageViewModel.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAAADIAAAByAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T18:09:58.166Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "MauiProgram.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\MauiProgram.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\MauiProgram.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\MauiProgram.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\MauiProgram.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBgAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T18:01:59.775Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Services\\AuthService.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Services\\AuthService.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Services\\AuthService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAswCEAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T18:01:41.359Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "LoginResult.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\LoginResult.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Models\\LoginResult.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\LoginResult.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Models\\LoginResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T18:01:06.258Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LoginRequest.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\LoginRequest.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Models\\LoginRequest.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Models\\LoginRequest.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Models\\LoginRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T18:00:33.158Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "ViewsLoginPage.xaml.sg.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\.vsdbgsrc\\d4dd56c31b3681ab0cdc5d286216ce8fdd73ab35\\ViewsLoginPage.xaml.sg.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\.vsdbgsrc\\d4dd56c31b3681ab0cdc5d286216ce8fdd73ab35\\ViewsLoginPage.xaml.sg.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAWwB8AAABnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T17:33:03.52Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\App.xaml.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\App.xaml.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\App.xaml.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T17:06:58.712Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "LoginPage.xaml.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAgwCMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T17:06:41.566Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "LoginPage.xaml",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Views\\LoginPage.xaml",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAgwIgAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-18T17:06:07.966Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "RestaurantSystem.MAUI.csproj",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\RestaurantSystem.MAUI.csproj",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-18T17:01:21.189Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "RestaurantSystem.API.csproj",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
-              "RelativeDocumentMoniker": "RestaurantSystem.API.csproj",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\RestaurantSystem.API.csproj",
-              "RelativeToolTip": "RestaurantSystem.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-18T17:01:23.861Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml.cs",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T16:57:45.681Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainPage.xaml",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml",
-              "RelativeDocumentMoniker": "..\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml",
-              "RelativeToolTip": "..\\RestaurantSystem.MAUI\\Pages\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-18T16:57:15.519Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Program.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Program.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -506,23 +308,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 0,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAQwDIAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T16:42:25.312Z"
+              "WhenOpened": "2025-11-18T16:42:25.312Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 17,
               "Title": "NhaHangCuaToiContext.cs",
-              "DocumentMoniker": "D:\\Tu_Lam\\RestaurantSystem.API\\Models\\NhaHangCuaToiContext.cs",
+              "DocumentMoniker": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Models\\NhaHangCuaToiContext.cs",
               "RelativeDocumentMoniker": "Models\\NhaHangCuaToiContext.cs",
-              "ToolTip": "D:\\Tu_Lam\\RestaurantSystem.API\\Models\\NhaHangCuaToiContext.cs",
+              "ToolTip": "D:\\Tu_Lam\\nhahangcuatoi\\RestaurantSystem.API\\Models\\NhaHangCuaToiContext.cs",
               "RelativeToolTip": "Models\\NhaHangCuaToiContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

@@ -21,13 +21,13 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = RestaurantSystem.MAUI
-build_property.ProjectDir = D:\Tu_Lam\RestaurantSystem.MAUI\
+build_property.ProjectDir = D:\Tu_Lam\nhahangcuatoi\RestaurantSystem.MAUI\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/App.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
@@ -37,7 +37,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/AppShell.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
@@ -47,7 +47,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/Controls/AddButton.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/Controls/AddButton.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.Controls.AddButton.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\Controls\AddButton.xaml
@@ -57,7 +57,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/Controls/CategoryChart.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/Controls/CategoryChart.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.Controls.CategoryChart.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\Controls\CategoryChart.xaml
@@ -67,7 +67,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/Controls/ProjectCardView.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/Controls/ProjectCardView.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.Controls.ProjectCardView.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\Controls\ProjectCardView.xaml
@@ -77,7 +77,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/Controls/TagView.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/Controls/TagView.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.Controls.TagView.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\Controls\TagView.xaml
@@ -87,7 +87,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/Controls/TaskView.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/Controls/TaskView.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.Controls.TaskView.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\Controls\TaskView.xaml
@@ -97,7 +97,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/MainPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\MainPage.xaml
@@ -107,7 +107,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/ManageMetaPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/ManageMetaPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.ManageMetaPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\ManageMetaPage.xaml
@@ -117,7 +117,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/ProjectDetailPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/ProjectDetailPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.ProjectDetailPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\ProjectDetailPage.xaml
@@ -127,7 +127,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/ProjectListPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/ProjectListPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.ProjectListPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\ProjectListPage.xaml
@@ -137,7 +137,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Pages/TaskDetailPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Pages/TaskDetailPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Pages.TaskDetailPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Pages\TaskDetailPage.xaml
@@ -147,7 +147,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Resources/Styles/AppStyles.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Resources/Styles/AppStyles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Resources.Styles.AppStyles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\AppStyles.xaml
@@ -157,7 +157,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Resources/Styles/Colors.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
@@ -167,7 +167,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Resources/Styles/Styles.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
@@ -177,7 +177,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Views/DashboardPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Views/DashboardPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Views.DashboardPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Views\DashboardPage.xaml
@@ -187,7 +187,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Views/LoginPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Views/LoginPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Views.LoginPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Views\LoginPage.xaml
@@ -197,11 +197,21 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Tu_Lam/RestaurantSystem.MAUI/Views/MenuPage.xaml]
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Views/MenuPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Views.MenuPage.xaml
 build_metadata.AdditionalFiles.TargetPath = Views\MenuPage.xaml
 build_metadata.AdditionalFiles.RelativePath = Views\MenuPage.xaml
+build_metadata.AdditionalFiles.Inflator = Runtime
+build_metadata.AdditionalFiles.NoWarn = 
+build_metadata.AdditionalFiles.EnableDiagnostics = 
+build_metadata.AdditionalFiles.LineInfo = 
+
+[D:/Tu_Lam/nhahangcuatoi/RestaurantSystem.MAUI/Views/ProfilePopup.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = RestaurantSystem.MAUI.Views.ProfilePopup.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ProfilePopup.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ProfilePopup.xaml
 build_metadata.AdditionalFiles.Inflator = Runtime
 build_metadata.AdditionalFiles.NoWarn = 
 build_metadata.AdditionalFiles.EnableDiagnostics = 

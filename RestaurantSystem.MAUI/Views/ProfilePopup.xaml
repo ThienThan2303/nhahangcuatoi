@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaurantSystem.MAUI.Views.ProfilePopup"
+             Title="Thông tin cá nhân"
+             BackgroundColor="#00000000">
+
+    <Grid RowDefinitions="*" Padding="20">
+
+        <!-- Main Popup Container -->
+        <Border StrokeShape="RoundRectangle 24"
+                BackgroundColor="White"
+                Stroke="Transparent"
+                VerticalOptions="Center"
+                HorizontalOptions="Center"
+                WidthRequest="340">
+            <Border.Shadow>
+                <Shadow Brush="#000000" Offset="0,8" Radius="24" Opacity="0.3"/>
+            </Border.Shadow>
+
+            <VerticalStackLayout Spacing="0">
+
+                <!-- Header with Brown Background -->
+                <Grid ColumnDefinitions="*, Auto" 
+                      BackgroundColor="#9E6F40"
+                      Padding="20,16">
+
+                    <!-- Close Button -->
+                    <Button Grid.Column="1"
+                            Text="✕"
+                            Clicked="OnCloseClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="White"
+                            FontSize="24"
+                            Padding="0" 
+                            WidthRequest="40"
+                            HeightRequest="40"
+                            HorizontalOptions="End"
+                            VerticalOptions="Start"/>
+                </Grid>
+
+                <!-- Content -->
+                <VerticalStackLayout Padding="24,20" Spacing="0" x:Name="ViewProfileContent">
+
+                    <!-- Avatar Section -->
+                    <VerticalStackLayout Spacing="12" HorizontalOptions="Center" Margin="0,0,0,20">
+                        <Border StrokeShape="RoundRectangle 50"
+                                HeightRequest="100"
+                                WidthRequest="100"
+                                StrokeThickness="3"
+                                Stroke="#9E6F40"
+                                HorizontalOptions="Center">
+                            <Image x:Name="ProfileAvatar"
+                                   Source="icon_staff.png"
+                                   Aspect="AspectFill"
+                                   BackgroundColor="#E5E7EB"/>
+                        </Border>
+
+                        <!-- Camera Icon Button (for update) -->
+                        <Button x:Name="CameraButton"
+                                Text="📷"
+                                Clicked="OnChangeAvatarClicked"
+                                BackgroundColor="#F9F8F6"
+                                TextColor="#9E6F40"
+                                FontSize="24"
+                                WidthRequest="40"
+                                HeightRequest="40"
+                                CornerRadius="20"
+                                Padding="0"
+                                HorizontalOptions="Center"
+                                Margin="0,-50,0,0"
+                                IsVisible="False"/>
+                    </VerticalStackLayout>
+
+                    <!-- Name Section -->
+                    <Label x:Name="ProfileNameLabel"
+                           Text="Nguyễn Văn A"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#2D3436"
+                           HorizontalTextAlignment="Center"
+                           FontFamily="serif"/>
+
+                    <!-- Position Badge -->
+                    <StackLayout Orientation="Horizontal"
+                                 HorizontalOptions="Center"
+                                 Margin="0,8,0,20"
+                                 Spacing="8">
+                        <Label Text="●"
+                               FontSize="12"
+                               TextColor="#4CAF50"
+                               VerticalOptions="Center"/>
+                        <Label x:Name="PositionLabel"
+                               Text="NHÂN VIÊN"
+                               FontSize="12"
+                               TextColor="#757575"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+
+                    <!-- Divider -->
+                    <BoxView HeightRequest="1"
+                             Color="#E0E0E0"
+                             Margin="0,12,0,12"/>
+
+                    <!-- Info Grid -->
+                    <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" ColumnSpacing="20" RowSpacing="16">
+
+                        <!-- Position Info -->
+                        <VerticalStackLayout Grid.Row="0" Grid.Column="0" Spacing="4">
+                            <Label Text="CẤP BẬC"
+                                   FontSize="11"
+                                   TextColor="#999999"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1"/>
+                            <Label x:Name="PositionInfoLabel"
+                                   Text="Nhân viên"
+                                   FontSize="14"
+                                   TextColor="#2D3436"
+                                   FontAttributes="Bold"/>
+                        </VerticalStackLayout>
+
+                        <!-- Status Info -->
+                        <VerticalStackLayout Grid.Row="0" Grid.Column="1" Spacing="4">
+                            <Label Text="TRẠNG THÁI"
+                                   FontSize="11"
+                                   TextColor="#999999"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1"/>
+                            <Label x:Name="StatusLabel"
+                                   Text="Đang làm việc"
+                                   FontSize="14"
+                                   TextColor="#4CAF50"
+                                   FontAttributes="Bold"/>
+                        </VerticalStackLayout>
+
+                        <!-- Phone Info -->
+                        <VerticalStackLayout Grid.Row="1" Grid.Column="0" Spacing="4">
+                            <Label Text="SỐ ĐIỆN THOẠI"
+                                   FontSize="11"
+                                   TextColor="#999999"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1"/>
+                            <Label x:Name="PhoneLabel"
+                                   Text="0909 123 456"
+                                   FontSize="14"
+                                   TextColor="#2D3436"
+                                   FontAttributes="Bold"/>
+                        </VerticalStackLayout>
+
+                        <!-- Email Info -->
+                        <VerticalStackLayout Grid.Row="1" Grid.Column="1" Spacing="4">
+                            <Label Text="EMAIL"
+                                   FontSize="11"
+                                   TextColor="#999999"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1"/>
+                            <Label x:Name="EmailLabel"
+                                   Text="staff@tiendat.com"
+                                   FontSize="14"
+                                   TextColor="#2D3436"
+                                   FontAttributes="Bold"/>
+                        </VerticalStackLayout>
+
+                        <!-- DOB Info -->
+                        <VerticalStackLayout Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" Spacing="4">
+                            <Label Text="NGÀY SINH"
+                                   FontSize="11"
+                                   TextColor="#999999"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1"/>
+                            <Label x:Name="DOBLabel"
+                                   Text="15/08/1998"
+                                   FontSize="14"
+                                   TextColor="#2D3436"
+                                   FontAttributes="Bold"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <!-- Divider -->
+                    <BoxView HeightRequest="1"
+                             Color="#E0E0E0"
+                             Margin="0,16,0,16"/>
+
+                    <!-- Edit Form (Hidden by default) -->
+                    <VerticalStackLayout x:Name="EditProfileContent" IsVisible="False" Spacing="12">
+
+                        <!-- Name Input -->
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="HỌ VÀ TÊN"
+                                   FontSize="12"
+                                   TextColor="#5D3C1F"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1.5"/>
+                            <Border Stroke="#E5E7EB"
+                                    StrokeThickness="2"
+                                    StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="#F9F8F6"
+                                    Padding="12,0">
+                                <Entry x:Name="NameEntry"
+                                       Placeholder="Nhập họ và tên"
+                                       PlaceholderColor="#999999"
+                                       TextColor="#2D3436"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"/>
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <!-- Phone Input -->
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="SỐ ĐIỆN THOẠI"
+                                   FontSize="12"
+                                   TextColor="#5D3C1F"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1.5"/>
+                            <Border Stroke="#E5E7EB"
+                                    StrokeThickness="2"
+                                    StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="#F9F8F6"
+                                    Padding="12,0">
+                                <Entry x:Name="PhoneEntry"
+                                       Placeholder="Nhập số điện thoại"
+                                       PlaceholderColor="#999999"
+                                       TextColor="#2D3436"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"
+                                       Keyboard="Telephone"/>
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <!-- Email Input -->
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="EMAIL"
+                                   FontSize="12"
+                                   TextColor="#5D3C1F"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1.5"/>
+                            <Border Stroke="#E5E7EB"
+                                    StrokeThickness="2"
+                                    StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="#F9F8F6"
+                                    Padding="12,0">
+                                <Entry x:Name="EmailEntry"
+                                       Placeholder="Nhập email"
+                                       PlaceholderColor="#999999"
+                                       TextColor="#2D3436"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"
+                                       Keyboard="Email"/>
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <!-- DOB Input -->
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="NGÀY SINH"
+                                   FontSize="12"
+                                   TextColor="#5D3C1F"
+                                   FontAttributes="Bold"
+                                   CharacterSpacing="1.5"/>
+                            <Grid ColumnDefinitions="*, Auto, *, Auto, *" ColumnSpacing="8">
+                                <Border Grid.Column="0"
+                                        Stroke="#E5E7EB"
+                                        StrokeThickness="2"
+                                        StrokeShape="RoundRectangle 10"
+                                        BackgroundColor="#F9F8F6"
+                                        Padding="12,0">
+                                    <Picker x:Name="DayPicker"
+                                            SelectedIndexChanged="OnDayChanged"
+                                            BackgroundColor="Transparent"
+                                            TextColor="#2D3436"
+                                            Title="Ngày"/>
+                                </Border>
+
+                                <Label Grid.Column="1" Text="/" VerticalOptions="Center" FontSize="16"/>
+
+                                <Border Grid.Column="2"
+                                        Stroke="#E5E7EB"
+                                        StrokeThickness="2"
+                                        StrokeShape="RoundRectangle 10"
+                                        BackgroundColor="#F9F8F6"
+                                        Padding="12,0">
+                                    <Picker x:Name="MonthPicker"
+                                            SelectedIndexChanged="OnMonthChanged"
+                                            BackgroundColor="Transparent"
+                                            TextColor="#2D3436"
+                                            Title="Tháng"/>
+                                </Border>
+
+                                <Label Grid.Column="3" Text="/" VerticalOptions="Center" FontSize="16"/>
+
+                                <Border Grid.Column="4"
+                                        Stroke="#E5E7EB"
+                                        StrokeThickness="2"
+                                        StrokeShape="RoundRectangle 10"
+                                        BackgroundColor="#F9F8F6"
+                                        Padding="12,0">
+                                    <Picker x:Name="YearPicker"
+                                            SelectedIndexChanged="OnYearChanged"
+                                            BackgroundColor="Transparent"
+                                            TextColor="#2D3436"
+                                            Title="Năm"/>
+                                </Border>
+                            </Grid>
+                        </VerticalStackLayout>
+
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+
+                <!-- Footer Button -->
+                <Button x:Name="ActionButton"
+                        Text="Đóng"
+                        Clicked="OnActionClicked"
+                        BackgroundColor="#9E6F40"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        CornerRadius="12"
+                        Margin="24,0,24,24"
+                        HeightRequest="48"/>
+
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+
+</ContentPage>

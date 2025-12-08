@@ -3,15 +3,16 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="RestaurantSystem.MAUI.Views.LoginPage"
              xmlns:vm="clr-namespace:RestaurantSystem.MAUI.ViewModels"
-             Title="Đăng Nhập"
+             Title="Restaurant Management"
              Shell.NavBarIsVisible="False"
              x:DataType="vm:LoginPageViewModel"
-             BackgroundColor="#F0F2F5">
+             BackgroundColor="#F9F8F6">
 
-    <Grid ColumnDefinitions="*, 1.2*">
+    <Grid RowDefinitions="*" ColumnDefinitions="*, 1.2*">
 
-        <Grid Grid.Column="0">
-            <Image Source="login_bg.png"
+        <!-- Left Side - Background Image & Branding (Hidden on Small Screens) -->
+        <Grid Grid.Column="0" x:Name="LeftPanel">
+            <Image Source="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;q=80&amp;w=1000"
                    Aspect="AspectFill"
                    HorizontalOptions="Fill"
                    VerticalOptions="Fill" />
@@ -25,123 +26,417 @@
                 </BoxView.Background>
             </BoxView>
 
-            <VerticalStackLayout VerticalOptions="End" Padding="40" Spacing="10">
+            <VerticalStackLayout VerticalOptions="End" Padding="48" Spacing="16">
                 <Label Text="Elevate Your&#10;Dining Experience"
                        TextColor="White"
-                       FontSize="32"
+                       FontSize="48"
                        FontAttributes="Bold"
-                       LineHeight="1.2"/>
+                       LineHeight="1.2"
+                       FontFamily="serif"/>
 
                 <Label Text="Manage your restaurant with elegance and precision, from reservations to culinary excellence."
                        TextColor="#E0E0E0"
-                       FontSize="14"
+                       FontSize="18"
                        Opacity="0.9"/>
             </VerticalStackLayout>
         </Grid>
 
-        <Grid Grid.Column="1" BackgroundColor="#F8F7F5">
+        <!-- Right Side - Dynamic Auth Forms -->
+        <Grid Grid.Column="1" BackgroundColor="#F9F8F6" Padding="24,0">
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" WidthRequest="400" Spacing="24">
 
-            <VerticalStackLayout VerticalOptions="Center"
-                                 HorizontalOptions="Center"
-                                 WidthRequest="400"
-                                 Spacing="25">
-
-                <VerticalStackLayout Spacing="5">
-                    <Label Text="Chào bạn"
-                           TextColor="#5D3C1F" FontSize="36"
-                           FontAttributes="Bold"
-                           HorizontalOptions="Start"/>
-
-                    <Label Text="Cùng trải nghiệm với chúng tôi nha"
-                           TextColor="#757575"
-                           FontSize="16"
-                           HorizontalOptions="Start"/>
-                </VerticalStackLayout>
-
-                <VerticalStackLayout Spacing="20" Margin="0,20,0,0">
-
+                <!-- LOGIN FORM -->
+                <VerticalStackLayout x:Name="LoginForm" Spacing="24" IsVisible="True">
                     <VerticalStackLayout Spacing="8">
-                        <Label Text="USERNAME"
-                               TextColor="#5D3C1F" FontSize="12"
+                        <Label Text="Chào bạn,"
+                               TextColor="#2D3436"
+                               FontSize="40"
                                FontAttributes="Bold"
-                               CharacterSpacing="1"/>
-                        <Border Stroke="#E0E0E0"
-                                StrokeThickness="1"
-                                StrokeShape="RoundRectangle 8"
-                                BackgroundColor="White" HeightRequest="50"
-                                Padding="15,0">
-                            <Entry Placeholder="Enter your username"
-                                   Text="{Binding Username}"
-                                   PlaceholderColor="#9E9E9E"
-                                   TextColor="#333"
-                                   BackgroundColor="Transparent"/>
-                        </Border>
+                               FontFamily="serif"/>
+                        <Label Text="Vui lòng đăng nhập để tiếp tục"
+                               TextColor="#757575"
+                               FontSize="16"/>
                     </VerticalStackLayout>
 
+                    <!-- Username Field -->
                     <VerticalStackLayout Spacing="8">
-                        <Label Text="PASSWORD"
+                        <Label Text="TÊN ĐĂNG NHẬP"
                                TextColor="#5D3C1F"
                                FontSize="12"
                                FontAttributes="Bold"
-                               CharacterSpacing="1"/>
-                        <Border Stroke="#E0E0E0"
-                                StrokeThickness="1"
-                                StrokeShape="RoundRectangle 8"
-                                BackgroundColor="White"
+                               CharacterSpacing="1.5"/>
+                        <Border Stroke="#E5E7EB"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 12"
+                                BackgroundColor="#E5E7EB"
+                                Opacity="0.5"
                                 HeightRequest="50"
-                                Padding="15,0">
-                            <Grid ColumnDefinitions="*, Auto">
-                                <Entry x:Name="txtPassword"
-                                       Grid.Column="0"
-                                       Text="{Binding Password}"
-                                       Placeholder="Enter your password"
+                                Padding="12,0">
+                            <Grid ColumnDefinitions="Auto, *">
+                                <Label Grid.Column="0"
+                                       Text="👤"
+                                       FontSize="18"
+                                       VerticalOptions="Center"
+                                       Margin="0,0,8,0"/>
+                                <Entry Grid.Column="1"
+                                       Placeholder="Nhập tên đăng nhập"
+                                       Text="{Binding Username}"
                                        PlaceholderColor="#9E9E9E"
-                                       TextColor="#333"
-                                       IsPassword="True"
-                                       BackgroundColor="Transparent"/>
-
-                                <ImageButton x:Name="btnTogglePassword"
-                                             Grid.Column="1"
-                                             Source="eye_hide.png"
-                                             Clicked="OnTogglePasswordClicked"
-                                             VerticalOptions="Center"
-                                             WidthRequest="30"
-                                             HeightRequest="30"
-                                             BackgroundColor="Transparent"
-                                             Margin="0,0,-5,0"/>
+                                       TextColor="#2D3436"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"/>
                             </Grid>
                         </Border>
                     </VerticalStackLayout>
 
+                    <!-- Password Field -->
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="MẬT KHẨU"
+                               TextColor="#5D3C1F"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               CharacterSpacing="1.5"/>
+                        <Border Stroke="#E5E7EB"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 12"
+                                BackgroundColor="#E5E7EB"
+                                Opacity="0.5"
+                                HeightRequest="50"
+                                Padding="12,0">
+                            <Grid ColumnDefinitions="Auto, *, Auto">
+                                <Label Grid.Column="0"
+                                       Text="🔒"
+                                       FontSize="18"
+                                       VerticalOptions="Center"
+                                       Margin="0,0,8,0"/>
+                                <Entry x:Name="LoginPasswordEntry"
+                                       Grid.Column="1"
+                                       Text="{Binding Password}"
+                                       Placeholder="Nhập mật khẩu"
+                                       PlaceholderColor="#9E9E9E"
+                                       TextColor="#2D3436"
+                                       IsPassword="True"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"/>
+                                <ImageButton Grid.Column="2"
+                                             Source="eye_hide.png"
+                                             x:Name="LoginTogglePasswordBtn"
+                                             Clicked="OnLoginTogglePasswordClicked"
+                                             VerticalOptions="Center"
+                                             HorizontalOptions="End"
+                                             WidthRequest="24"
+                                             HeightRequest="24"
+                                             BackgroundColor="Transparent"
+                                             Padding="0"/>
+                            </Grid>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <!-- Login Button -->
+                    <Button Text="Đăng nhập"
+                            Command="{Binding LoginCommand}"
+                            IsEnabled="{Binding CanLogin}"
+                            BackgroundColor="#9E6F40"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            CornerRadius="12"
+                            HeightRequest="56"
+                            Margin="0,16,0,0"
+                            Opacity="0.9">
+                        <Button.Shadow>
+                            <Shadow Brush="#9E6F40" Offset="0,4" Radius="8" Opacity="0.3"/>
+                        </Button.Shadow>
+                    </Button>
+
+                    <!-- Forgot Password Link -->
+                    <Button Text="Quên mật khẩu?"
+                            Clicked="OnForgotPasswordClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="#757575"
+                            FontSize="14"
+                            FontAttributes="Bold"
+                            Padding="0"
+                            HeightRequest="40"/>
                 </VerticalStackLayout>
 
-                <Button Text="Login"
-                        Command="{Binding LoginCommand}"
-                        IsEnabled="{Binding CanLogin}"
-                        BackgroundColor="#9E6F40"
-                        TextColor="White"
-                        FontAttributes="Bold"
-                        FontSize="16"
-                        CornerRadius="8"
-                        HeightRequest="55"
-                        Margin="0,10,0,0">
-                    <Button.Shadow>
-                        <Shadow Brush="#9E6F40" Offset="0,5" Radius="10" Opacity="0.4"/>
-                    </Button.Shadow>
-                </Button>
+                <!-- FORGOT EMAIL FORM -->
+                <VerticalStackLayout x:Name="ForgotEmailForm" Spacing="24" IsVisible="False">
+                    <Button Text="← Quay lại"
+                            Clicked="OnBackToLoginClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="#9E6F40"
+                            FontAttributes="Bold"
+                            FontSize="14"
+                            Padding="0"
+                            HeightRequest="40"
+                            HorizontalOptions="Start"/>
 
-                <Label Text="Forgot Password?"
-                       TextColor="#757575"
-                       FontSize="14"
-                       HorizontalOptions="Center"
-                       TextDecorations="Underline">
-                    <Label.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnForgotPasswordTapped"/>
-                    </Label.GestureRecognizers>
-                </Label>
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Quên mật khẩu?"
+                               TextColor="#2D3436"
+                               FontSize="32"
+                               FontAttributes="Bold"
+                               FontFamily="serif"/>
+                        <Label Text="Nhập email đã đăng ký để nhận mã OTP xác thực."
+                               TextColor="#757575"
+                               FontSize="14"/>
+                    </VerticalStackLayout>
+
+                    <!-- Email Field -->
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="ĐỊA CHỈ EMAIL"
+                               TextColor="#5D3C1F"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               CharacterSpacing="1.5"/>
+                        <Border Stroke="#E5E7EB"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 12"
+                                BackgroundColor="#E5E7EB"
+                                Opacity="0.5"
+                                HeightRequest="50"
+                                Padding="12,0">
+                            <Grid ColumnDefinitions="Auto, *">
+                                <Label Grid.Column="0"
+                                       Text="✉️"
+                                       FontSize="18"
+                                       VerticalOptions="Center"
+                                       Margin="0,0,8,0"/>
+                                <Entry Grid.Column="1"
+                                       x:Name="EmailEntry"
+                                       Placeholder="example@email.com"
+                                       PlaceholderColor="#9E9E9E"
+                                       TextColor="#2D3436"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"
+                                       Keyboard="Email"/>
+                            </Grid>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <!-- Send OTP Button -->
+                    <Button Text="Gửi mã OTP"
+                            Clicked="OnSendOTPClicked"
+                            BackgroundColor="#9E6F40"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            CornerRadius="12"
+                            HeightRequest="56"
+                            Margin="0,16,0,0"
+                            Opacity="0.9">
+                        <Button.Shadow>
+                            <Shadow Brush="#9E6F40" Offset="0,4" Radius="8" Opacity="0.3"/>
+                        </Button.Shadow>
+                    </Button>
+                </VerticalStackLayout>
+
+                <!-- VERIFY OTP FORM -->
+                <VerticalStackLayout x:Name="VerifyOTPForm" Spacing="24" IsVisible="False">
+                    <Button Text="← Quay lại"
+                            Clicked="OnBackToForgotEmailClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="#9E6F40"
+                            FontAttributes="Bold"
+                            FontSize="14"
+                            Padding="0"
+                            HeightRequest="40"
+                            HorizontalOptions="Start"/>
+
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Nhập mã OTP"
+                               TextColor="#2D3436"
+                               FontSize="32"
+                               FontAttributes="Bold"
+                               FontFamily="serif"/>
+                        <StackLayout Orientation="Horizontal">
+                            <Label Text="Mã xác thực đã được gửi đến"
+                                   TextColor="#757575"
+                                   FontSize="14"/>
+                            <Label x:Name="DisplayEmailLabel"
+                                   Text=""
+                                   TextColor="#9E6F40"
+                                   FontSize="14"
+                                   FontAttributes="Bold"/>
+                        </StackLayout>
+                    </VerticalStackLayout>
+
+                    <!-- OTP Field -->
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="MÃ OTP"
+                               TextColor="#5D3C1F"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               CharacterSpacing="1.5"/>
+                        <Border Stroke="#E5E7EB"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 12"
+                                BackgroundColor="#E5E7EB"
+                                Opacity="0.5"
+                                HeightRequest="50"
+                                Padding="12,0">
+                            <Grid ColumnDefinitions="Auto, *">
+                                <Label Grid.Column="0"
+                                       Text="🔑"
+                                       FontSize="18"
+                                       VerticalOptions="Center"
+                                       Margin="0,0,8,0"/>
+                                <Entry Grid.Column="1"
+                                       x:Name="OTPEntry"
+                                       Placeholder="Nhập 6 số"
+                                       PlaceholderColor="#9E9E9E"
+                                       TextColor="#2D3436"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"
+                                       Keyboard="Numeric"
+                                       MaxLength="6"/>
+                            </Grid>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <!-- Verify OTP Button -->
+                    <Button Text="Xác nhận"
+                            Clicked="OnVerifyOTPClicked"
+                            BackgroundColor="#9E6F40"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            CornerRadius="12"
+                            HeightRequest="56"
+                            Margin="0,16,0,0"
+                            Opacity="0.9">
+                        <Button.Shadow>
+                            <Shadow Brush="#9E6F40" Offset="0,4" Radius="8" Opacity="0.3"/>
+                        </Button.Shadow>
+                    </Button>
+
+                    <!-- Resend OTP Link -->
+                    <Button Text="Gửi lại mã?"
+                            Clicked="OnResendOTPClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="#757575"
+                            FontSize="14"
+                            FontAttributes="Bold"
+                            Padding="0"
+                            HeightRequest="40"/>
+                </VerticalStackLayout>
+
+                <!-- RESET PASSWORD FORM -->
+                <VerticalStackLayout x:Name="ResetPasswordForm" Spacing="24" IsVisible="False">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Tạo mật khẩu mới"
+                               TextColor="#2D3436"
+                               FontSize="32"
+                               FontAttributes="Bold"
+                               FontFamily="serif"/>
+                        <Label Text="Vui lòng nhập mật khẩu mới của bạn."
+                               TextColor="#757575"
+                               FontSize="14"/>
+                    </VerticalStackLayout>
+
+                    <!-- New Password Field -->
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="MẬT KHẨU MỚI"
+                               TextColor="#5D3C1F"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               CharacterSpacing="1.5"/>
+                        <Border Stroke="#E5E7EB"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 12"
+                                BackgroundColor="#E5E7EB"
+                                Opacity="0.5"
+                                HeightRequest="50"
+                                Padding="12,0">
+                            <Grid ColumnDefinitions="Auto, *, Auto">
+                                <Label Grid.Column="0"
+                                       Text="🔒"
+                                       FontSize="18"
+                                       VerticalOptions="Center"
+                                       Margin="0,0,8,0"/>
+                                <Entry Grid.Column="1"
+                                       x:Name="NewPasswordEntry"
+                                       Placeholder="Nhập mật khẩu mới"
+                                       PlaceholderColor="#9E9E9E"
+                                       TextColor="#2D3436"
+                                       IsPassword="True"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"/>
+                                <ImageButton Grid.Column="2"
+                                             Source="eye_hide.png"
+                                             x:Name="NewPasswordToggleBtn"
+                                             Clicked="OnNewPasswordToggleClicked"
+                                             VerticalOptions="Center"
+                                             HorizontalOptions="End"
+                                             WidthRequest="24"
+                                             HeightRequest="24"
+                                             BackgroundColor="Transparent"
+                                             Padding="0"/>
+                            </Grid>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <!-- Confirm Password Field -->
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="XÁC NHẬN MẬT KHẨU"
+                               TextColor="#5D3C1F"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               CharacterSpacing="1.5"/>
+                        <Border Stroke="#E5E7EB"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 12"
+                                BackgroundColor="#E5E7EB"
+                                Opacity="0.5"
+                                HeightRequest="50"
+                                Padding="12,0">
+                            <Grid ColumnDefinitions="Auto, *, Auto">
+                                <Label Grid.Column="0"
+                                       Text="✓"
+                                       FontSize="18"
+                                       VerticalOptions="Center"
+                                       Margin="0,0,8,0"/>
+                                <Entry Grid.Column="1"
+                                       x:Name="ConfirmPasswordEntry"
+                                       Placeholder="Nhập lại mật khẩu mới"
+                                       PlaceholderColor="#9E9E9E"
+                                       TextColor="#2D3436"
+                                       IsPassword="True"
+                                       BackgroundColor="Transparent"
+                                       FontAttributes="Bold"/>
+                                <ImageButton Grid.Column="2"
+                                             Source="eye_hide.png"
+                                             x:Name="ConfirmPasswordToggleBtn"
+                                             Clicked="OnConfirmPasswordToggleClicked"
+                                             VerticalOptions="Center"
+                                             HorizontalOptions="End"
+                                             WidthRequest="24"
+                                             HeightRequest="24"
+                                             BackgroundColor="Transparent"
+                                             Padding="0"/>
+                            </Grid>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <!-- Reset Password Button -->
+                    <Button Text="Đổi mật khẩu"
+                            Clicked="OnResetPasswordClicked"
+                            BackgroundColor="#9E6F40"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            CornerRadius="12"
+                            HeightRequest="56"
+                            Margin="0,16,0,0"
+                            Opacity="0.9">
+                        <Button.Shadow>
+                            <Shadow Brush="#9E6F40" Offset="0,4" Radius="8" Opacity="0.3"/>
+                        </Button.Shadow>
+                    </Button>
+                </VerticalStackLayout>
 
             </VerticalStackLayout>
         </Grid>
-
     </Grid>
 </ContentPage>
